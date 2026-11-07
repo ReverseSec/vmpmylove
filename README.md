@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-Analyze VMProtect binaries without actually executing any user code.
+Analyze unpacked VMProtect binaries without executing the target binary.
 </p>
 
 ## Usage
